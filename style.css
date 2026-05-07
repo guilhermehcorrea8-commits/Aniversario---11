@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #fff;
+  min-height: 100vh;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+.header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 10px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.header-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.user {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.card.login {
+  background: rgba(30, 41, 59, 0.95);
+  padding: 30px 25px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 350px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+
+  animation: fadeUp 0.4s ease;
+}
+
+.card.login h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  box-shadow: 0 0 0 2px #22c55e;
+}
+
+.card.login input {
+  width: 100%;
+  margin-bottom: 12px;
+  background: #0f172a;
+  color: #fff;
+}
+
+.card.login input::placeholder {
+  color: #94a3b8;
+}
+
+.btn {
+  background: #22c55e;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  width: 150px;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #16a34a;
+}
+
+.btn-danger {
+  background: #ef4444;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+}
+
+.card.login button {
+  width: 100%;
+  height: 20px;
+  font-weight: bold;
+  border-radius: 20px;
+  background-color: #16a34a;
+  border: none;
+}
+
+.form-container {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.card-aniver {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1e293b;
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.card-aniver:hover {
+  transform: translateY(-3px);
+  background: #263449;
+}
+
+.card-aniver img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.card-aniver h3 {
+  font-size: 16px;
+}
+
+.card-aniver p {
+  font-size: 13px;
+  color: #cbd5f5;
+}
+
+.dias {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.dias.hoje {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.card-aniver button {
+  margin-left: auto;
+  background: #ef4444;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card-aniver button:hover {
+  background: #dc2626;
+}
+
+.grafico-box {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+}
+
+#grafico {
+  width: 100%;
+  height: 100%;
+}
+
+a {
+  color: #22c55e;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

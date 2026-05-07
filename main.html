@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Aniversários</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1><i class="ri-cake-2-fill"></i> Sistema de Aniversários</h1>
+
+            <div class="header-right">
+                <span id="user" class="user"></span>
+                <button onclick="logout()" class="btn-danger">Sair</button>
+            </div>
+        </header>
+
+        <section class="form-container">
+            <h2><i class="ri-add-large-fill"></i> Novo Aniversário</h2>
+
+            <div class="form-grid">
+                <input id="nome" placeholder="Nome">
+                <input id="data" type="date">
+                <input id="presente" placeholder="Sugestão de presente">
+            </div>
+
+            <button onclick="salvar()" class="btn">Salvar</button>
+        </section>
+
+        <section>
+            <h2><i class="ri-calendar-todo-line"></i> Próximos Aniversários</h2>
+            <div id="lista" class="lista"></div>
+        </section>
+
+        <section>
+            <h2><i class="ri-bar-chart-2-line"></i> Aniversários por mês</h2>
+
+            <div class="grafico-box">
+                <canvas id="grafico"></canvas>
+            </div>
+        </section>
+
+    </div>
+
+    <script type="module" src="auth.js"></script>
+    <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
